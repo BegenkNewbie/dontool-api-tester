@@ -1,0 +1,19 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "Dontool - API",
+  "outputfilename": "dontool-api",
+  "frontend:install": "",
+  "frontend:build": "",
+  "frontend:dev:watcher": "",
+  "frontend:dev:serverUrl": "http://localhost:5182",
+  "author": {
+    "name": "DataOn"
+  },
+  "info": {
+    "companyName": "DataOn",
+    "productName": "Dontool - API",
+    "productVersion": "1.0.0",
+    "copyright": "Copyright © 2026 DataOn",
+    "comments": "DataOn Collaborative REST API Client"
+  }
+}

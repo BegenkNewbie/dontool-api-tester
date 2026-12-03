@@ -1,0 +1,11 @@
+bin/
+data/
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.*
+!.env.example
+.DS_Store
+
+desktop/build/bin/
