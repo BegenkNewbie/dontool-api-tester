@@ -12,11 +12,14 @@ Self-hosted Go platform for **Dontool - API** (*DataOn Collaborative REST API Cl
 ## Build Server Binaries (Linux, Windows, macOS)
 
 ```bash
-# 1. Sync latest Web + PWA frontend build from ../api-space
+# 1. Install frontend dependencies (first time only)
+make frontend-install
+
+# 2. Sync latest Web + PWA frontend build from ./frontend
 make sync-web
 
-# 2. Run all Go tests (server + shared packages + desktop)
-make test-all
+# 3. Run all tests (frontend + Go server + desktop)
+make frontend-test && make test-all
 
 # 3. Cross-compile Linux amd64 binary (zero CGO)
 make build-linux
@@ -36,7 +39,7 @@ make build-server-all
 ## Build Desktop App (Wails v2)
 
 ```bash
-# 1. Sync Desktop frontend build (no PWA/SW) from ../api-space
+# 1. Sync Desktop frontend build (no PWA/SW) from ./frontend
 make sync-desktop
 
 # 2. Build macOS DMGs (Apple Silicon + Intel)

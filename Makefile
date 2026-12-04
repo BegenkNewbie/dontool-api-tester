@@ -1,7 +1,13 @@
-.PHONY: sync-web sync-desktop build build-linux build-server-all desktop-dev desktop-build desktop-build-mac-dmg desktop-build-win test test-all run
+.PHONY: frontend-install frontend-test sync-web sync-desktop build build-linux build-server-all desktop-dev desktop-build desktop-build-mac-dmg desktop-build-win test test-all run
 
-WEB_SRC_DIR ?= ../api-space
+WEB_SRC_DIR ?= ./frontend
 PNPM ?= npx --yes pnpm@9.15.4
+
+frontend-install:
+	cd $(WEB_SRC_DIR) && $(PNPM) install
+
+frontend-test:
+	cd $(WEB_SRC_DIR) && $(PNPM) -r typecheck && $(PNPM) -r test
 
 # Rebuild Web + PWA frontend and copy into web/dist for API Server go:embed
 sync-web:

@@ -9,3 +9,10 @@ data/
 .DS_Store
 
 desktop/build/bin/
+frontend/node_modules/
+frontend/apps/*/node_modules/
+frontend/packages/*/node_modules/
+frontend/apps/web/dist/
+frontend/apps/web/dist-desktop/
+frontend/apps/web/dev-dist/
+frontend/packages/*/dist/

@@ -1,0 +1,18 @@
+{
+  "name": "dontool-api-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Dontool - API — Collaborative REST API Client Frontend",
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "dev": "pnpm --filter @api-space/web dev",
+    "build": "pnpm --filter @api-space/web build",
+    "build:desktop": "pnpm --filter @api-space/web build:desktop",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

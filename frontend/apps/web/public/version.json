@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "buildId": "20261202-1648",
+  "releasedAt": "2026-12-02T09:48:00Z",
+  "whatsNew": [
+    "Self-Hosted Go Single Binary Server (SQLite + Embedded Web PWA, zero Docker/Node.js required).",
+    "Native Desktop App (Wails v2) for macOS (Intel & Apple Silicon), Windows, and Linux with pre-login Server Host setup, Recent Servers, and Change Server.",
+    "Local Go HTTP Runner in Desktop mode — test http://localhost and internal LAN APIs directly without CORS, plus opt-in Allow Insecure TLS for self-signed certificates.",
+    "OpenCollection (YAML) Level 1 Import & Export — import/export folders, .zip, or single .yml files with secret environment values stripped by default.",
+    "Email OTP Authentication (Register & Forgot Password) with hardened anti-abuse rate limits, first-registered-user auto-admin, multi-owner organizations, and email invitations.",
+    "Server-side HTTP Proxy (Web mode) supporting all response headers (including multiple Set-Cookie) and 20 MiB binary/file preview & download."
+  ],
+  "changes": [
+    "Inline {{variable}} highlighting pills (green for resolved, red for unresolved) across URL bar, Params, Headers, Form URL-Encoded, and Multipart fields.",
+    "Added Multipart form row delete and enable/disable toggles.",
+    "Switching servers in Desktop mode cleanly wipes session and local IndexedDB cache for a fresh sync."
+  ],
+  "bugFixes": [
+    "Added RFC 4122 v4 crypto.randomUUID polyfill for non-HTTPS LAN/IP origins.",
+    "Gated Cross-Origin-Opener-Policy header to trustworthy origins (HTTPS / localhost) to avoid browser warnings on HTTP IPs."
+  ],
+  "history": []
+}

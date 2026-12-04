@@ -1,0 +1,36 @@
+{
+  "name": "@api-space/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5182",
+    "build": "tsc --noEmit && vite build",
+    "build:desktop": "VITE_APP_MODE=desktop tsc --noEmit && VITE_APP_MODE=desktop vite build --outDir dist-desktop",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@api-space/shared": "workspace:*",
+    "@api-space/transport": "workspace:*",
+    "dexie": "^4.0.10",
+    "fflate": "^0.8.2",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "yaml": "^2.9.1",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/react": "^19.0.1",
+    "@types/react-dom": "^19.0.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^2.1.8",
+    "workbox-window": "^7.4.1"
+  }
+}
